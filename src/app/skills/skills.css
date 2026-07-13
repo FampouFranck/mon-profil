@@ -1,0 +1,27 @@
+.skills {
+  padding: 1.5rem 2rem;
+  text-align: center;
+}
+
+.skills h2 {
+  font-size: 1.3rem;
+  margin-bottom: 0.8rem;
+}
+
+.skills ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  cursor: pointer;
+}
+
+.skills li {
+  background: #eee;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}

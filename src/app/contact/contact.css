@@ -1,0 +1,15 @@
+.contact {
+  padding: 1.5rem 2rem;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 1.3rem;
+  margin-bottom: 0.8rem;
+}
+
+.contact p {
+  font-size: 0.95rem;
+  margin: 0.2rem 0;
+  color: #333;
+}
